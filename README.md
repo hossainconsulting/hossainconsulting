@@ -17,6 +17,17 @@ Projects are at different stages; planned scope is not completed delivery.
 The Salesforce companies are fictional simulations, not paid client delivery.
 No real customer data is used in those simulations.
 
+## Organisation (simulated)
+
+Hossain Consulting runs a simulated, fictional AI operating structure as a
+learning project toward architect-level skills. These are AI tools in assigned
+roles, not employees.
+
+- **Hemayet Hossain** — CEO.
+- **Claude Code** — Chief of Staff.
+- **Codex** — Chief of Engineering.
+- **Grok Bot** — Chief of Operations (day-to-day execution: schedules, outreach, site checks and reporting).
+
 ## Websites and profiles
 
 [Personal website](https://hemayethossain.com) ·
