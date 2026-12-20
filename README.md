@@ -27,6 +27,7 @@ roles, not employees.
 - **Claude Code** — Chief of Staff.
 - **Codex** — Chief of Engineering.
 - **Grok Bot** — Chief of Operations (day-to-day execution: schedules, outreach, site checks and reporting).
+- **Google Antigravity** — AI-assisted contributor (Chief of Platform & Integration) for authorised repository work under Hemayet Hossain's direction, including cross-VM and MCP integrations, cloud platform orchestration, browser verification, and project-based Architect skills development. Antigravity works through Hemayet's authorised tools and GitHub access; this credit does not represent a separate GitHub user or collaborator invitation.
 
 ## Websites and profiles
 
